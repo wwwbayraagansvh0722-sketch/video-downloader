@@ -13,7 +13,7 @@ Double-click it to install. No administrator rights are needed. Then start **Vid
 - Pick the quality yourself (8K, 4K, 1080p ...), MP4 or MKV
 - Audio only: M4A, MP3 320 kbps or WAV
 - Subtitles, thumbnail, whole playlists, or only a part of a video
-- Private videos through your browser's login (Firefox, Edge, Chrome)
+- Login-only videos: sign in once inside the program (Facebook, Instagram, TikTok, Vimeo); the login stays on your computer
 
 ## Updates
 
