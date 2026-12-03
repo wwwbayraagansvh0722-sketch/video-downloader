@@ -15,6 +15,17 @@ Double-click it to install. No administrator rights are needed. Then start **Vid
 - Subtitles, thumbnail, whole playlists, or only a part of a video
 - Login-only videos: sign in once inside the program (Facebook, Instagram, TikTok, Vimeo); the login stays on your computer
 
+## Free and Pro
+
+| | Free | Pro |
+|---|---|---|
+| Downloads per day | 5 | Unlimited |
+| Playlists | first 5 videos | Whole playlist |
+| Price | free | **$5 once**, up to 3 computers |
+
+**[Get Pro on Gumroad](https://bayarnyam.gumroad.com/l/ptjroc)**, then paste the licence key from your receipt under **PRO** in the program and press **Activate**.
+If you used Video Downloader before version 1.4, you already have Pro for free.
+
 ## Updates
 
 The program keeps itself up to date. When a new version is out, it shows **Update now** when it opens; one click and it restarts with the new version.
