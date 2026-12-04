@@ -1,6 +1,6 @@
 # Video Downloader
 
-A simple Windows program that downloads videos and audio from **YouTube, Vimeo, Instagram, Facebook, TikTok** and many other sites, in their original quality (nothing is re-encoded) and with no limit on video length.
+A simple Windows program that downloads videos and audio from **YouTube, Vimeo, Instagram, Facebook, TikTok** and many other sites, in their original quality (nothing is re-encoded unless you ask for it) and with no limit on video length.
 
 https://github.com/user-attachments/assets/bf609cb3-7b0c-4ce6-92e4-1ea15ac6eb1e
 
@@ -13,6 +13,7 @@ Double-click it to install. No administrator rights are needed. Then start **Vid
 ## Features
 
 - Pick the quality yourself (8K, 4K, 1080p ...), MP4 or MKV
+- **Editor-safe** (MP4): YouTube has no H.264 above 1080p, only VP9/AV1, which Premiere and some other editors do not open. Turn it on and those qualities are converted to H.264 after the download; H.264 videos are never touched
 - Audio only: M4A, MP3 320 kbps or WAV
 - Subtitles, thumbnail, whole playlists, or only a part of a video
 - Login-only videos: sign in once inside the program (Facebook, Instagram, TikTok, Vimeo); the login stays on your computer
