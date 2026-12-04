@@ -2,6 +2,8 @@
 
 A simple Windows program that downloads videos and audio from **YouTube, Vimeo, Instagram, Facebook, TikTok** and many other sites, in their original quality (nothing is re-encoded) and with no limit on video length.
 
+https://github.com/user-attachments/assets/bf609cb3-7b0c-4ce6-92e4-1ea15ac6eb1e
+
 ## Download
 
 **[⬇ Download VideoDownloader-Setup.exe](https://github.com/wwwbayraagansvh0722-sketch/video-downloader/releases/latest/download/VideoDownloader-Setup.exe)**
